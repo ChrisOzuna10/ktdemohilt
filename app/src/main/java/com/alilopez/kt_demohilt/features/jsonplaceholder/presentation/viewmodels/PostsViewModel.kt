@@ -1,10 +1,10 @@
-package com.alilopez.demo.features.jsonplaceholder.presentation.viewmodels
+package com.alilopez.kt_demohilt.features.jsonplaceholder.presentation.viewmodels
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.alilopez.demo.features.jsonplaceholder.domain.entities.Posts
 import com.alilopez.demo.features.jsonplaceholder.domain.usescases.GetPostsUseCase
-import com.alilopez.demo.features.jsonplaceholder.presentation.screens.PostsUIState
+import com.alilopez.kt_demohilt.features.jsonplaceholder.presentation.screens.PostsUIState
 import dagger.hilt.android.lifecycle.HiltViewModel
 import jakarta.inject.Inject
 import kotlinx.coroutines.flow.MutableStateFlow

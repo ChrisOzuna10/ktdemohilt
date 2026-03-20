@@ -1,7 +1,7 @@
-package com.alilopez.kt_demohilt
+    package com.alilopez.kt_demohilt
 
-import android.app.Application
-import dagger.hilt.android.HiltAndroidApp
+    import android.app.Application
+    import dagger.hilt.android.HiltAndroidApp
 
-@HiltAndroidApp
-class DemoHiltApp : Application()
+    @HiltAndroidApp
+    class DemoHiltApp : Application()

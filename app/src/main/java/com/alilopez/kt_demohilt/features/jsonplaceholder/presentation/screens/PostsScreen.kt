@@ -1,4 +1,4 @@
-package com.alilopez.demo.features.jsonplaceholder.presentation.screens
+package com.alilopez.kt_demohilt.features.jsonplaceholder.presentation.screens
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
@@ -29,8 +29,7 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.alilopez.demo.features.jsonplaceholder.presentation.components.PostsCard
-import com.alilopez.demo.features.jsonplaceholder.presentation.viewmodels.PostsViewModel
-
+import com.alilopez.kt_demohilt.features.jsonplaceholder.presentation.viewmodels.PostsViewModel
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PostsScreen(viewModel : PostsViewModel = hiltViewModel()) {
@@ -48,12 +47,11 @@ fun PostsScreen(viewModel : PostsViewModel = hiltViewModel()) {
                         )
                     }
                 },
-                // Botones en el extremo derecho (puedes poner varios)
                 actions = {
-                    IconButton(onClick = { /* Acción de buscar */ }) {
+                    IconButton(onClick = { }) {
                         Icon(Icons.Default.Search, contentDescription = "Buscar")
                     }
-                    IconButton(onClick = { /* Acción de refrescar */ }) {
+                    IconButton(onClick = { }) {
                         Icon(Icons.Default.Refresh, contentDescription = "Refrescar")
                     }
                 }
